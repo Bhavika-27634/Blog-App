@@ -11,57 +11,48 @@ const Navbar = () => {
   };
 
   return (
-    <nav className="bg-slate-950 text-white shadow-lg sticky top-0 z-50">
+    <nav className="bg-[#fff9f5] text-[#594653] shadow-sm sticky top-0 z-50 border-b border-pink-100">
       <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
 
         <Link to="/" className="text-2xl font-extrabold tracking-wide">
-          Blog<span className="text-blue-400">App.</span>
+          Blog<span className="text-pink-400">Bloom.</span> 🌷
         </Link>
 
         <div className="flex gap-3 md:gap-7 items-center text-sm md:text-base font-medium">
 
-          <Link
-            to="/"
-            className="hover:text-blue-400 transition"
-          >
+          <Link to="/" className="hover:text-pink-500 transition">
             Home
           </Link>
 
           {token ? (
             <>
-              <Link
-                to="/my-blogs"
-                className="hover:text-blue-400 transition"
-              >
+              <Link to="/my-blogs" className="hover:text-pink-500 transition">
                 My Blogs
               </Link>
 
               <Link
                 to="/create-blog"
-                className="bg-blue-500 hover:bg-blue-600 px-4 py-2 rounded-lg transition"
+                className="bg-pink-400 hover:bg-pink-500 text-white px-4 py-2 rounded-full transition shadow-sm"
               >
                 + Create
               </Link>
 
               <button
                 onClick={handleLogout}
-                className="border border-red-400 text-red-300 hover:bg-red-500 hover:text-white px-4 py-2 rounded-lg transition"
+                className="border border-pink-300 text-pink-500 hover:bg-pink-400 hover:text-white px-4 py-2 rounded-full transition"
               >
                 Logout
               </button>
             </>
           ) : (
             <>
-              <Link
-                to="/login"
-                className="hover:text-blue-400 transition"
-              >
+              <Link to="/login" className="hover:text-pink-500 transition">
                 Login
               </Link>
 
               <Link
                 to="/register"
-                className="bg-blue-500 hover:bg-blue-600 px-5 py-2 rounded-lg transition"
+                className="bg-pink-400 hover:bg-pink-500 text-white px-5 py-2 rounded-full transition shadow-sm"
               >
                 Register
               </Link>

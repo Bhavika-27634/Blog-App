@@ -23,96 +23,115 @@ function Home() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-slate-50">
+    <div className="min-h-screen bg-[#fffaf8] text-[#594653]">
 
       {/* Hero Section */}
-      <section className="bg-gradient-to-r from-slate-950 via-indigo-950 to-blue-900 text-white">
-        <div className="max-w-7xl mx-auto px-6 py-24 md:py-32">
-          <span className="bg-blue-500/20 text-blue-200 px-4 py-2 rounded-full text-sm">
-            ✨ Welcome to BlogApp
+      <section className="bg-gradient-to-br from-[#fce4ec] via-[#fff0e8] to-[#eee7fa]">
+        <div className="max-w-7xl mx-auto px-6 py-24 md:py-32 text-center">
+
+          <span className="bg-white/70 text-pink-600 px-5 py-2 rounded-full text-sm font-medium">
+            ✨ A little space for big ideas
           </span>
 
-          <h1 className="text-4xl md:text-6xl font-extrabold mt-8 max-w-3xl leading-tight">
-            Where Every Story
-            <span className="text-blue-400"> Matters.</span>
+          <h1 className="text-4xl md:text-6xl font-extrabold mt-9 leading-tight">
+            Welcome to
+            <span className="block text-pink-500">
+              BlogBloom. 🌷
+            </span>
           </h1>
 
-          <p className="text-slate-300 text-lg mt-6 max-w-2xl leading-relaxed">
-            Share your ideas, express your creativity and discover
-            inspiring stories from our blogging community.
+          <p className="text-[#806d7a] text-lg mt-6 max-w-2xl mx-auto leading-relaxed">
+            A cozy corner to share your thoughts, explore new ideas
+            and turn little inspirations into beautiful stories.
           </p>
 
-          <div className="flex flex-wrap gap-4 mt-9">
+          <div className="flex flex-wrap justify-center gap-4 mt-9">
             <Link
               to="/create-blog"
-              className="bg-blue-500 hover:bg-blue-600 px-7 py-3 rounded-xl font-semibold transition"
+              className="bg-pink-400 hover:bg-pink-500 text-white px-8 py-3 rounded-full font-semibold shadow-md transition"
             >
-              Start Writing →
+              Start Writing ✍️
             </Link>
 
             <a
               href="#latest"
-              className="border border-white/40 hover:bg-white/10 px-7 py-3 rounded-xl font-semibold transition"
+              className="bg-white/80 hover:bg-white text-pink-600 px-8 py-3 rounded-full font-semibold transition"
             >
-              Explore Blogs
+              Explore Stories ♡
             </a>
           </div>
+
+          <p className="text-pink-400 mt-12 text-2xl tracking-widest">
+            ✿ &nbsp; ♡ &nbsp; ✿
+          </p>
         </div>
       </section>
 
       {/* Features */}
-      <section className="max-w-7xl mx-auto px-6 py-12 grid md:grid-cols-3 gap-6">
+      <section className="max-w-7xl mx-auto px-6 py-16 grid md:grid-cols-3 gap-7">
+
         {[
-          ["✍️", "Share Your Ideas", "Create and publish your own stories."],
-          ["🌍", "Explore Stories", "Discover ideas from other writers."],
-          ["💡", "Get Inspired", "Learn something new with every article."]
+          ["✍️", "Write Freely", "Your thoughts deserve a beautiful place."],
+          ["🌸", "Find Inspiration", "Discover fresh ideas and lovely stories."],
+          ["💗", "Share Your World", "Connect through words and creativity."]
         ].map((item) => (
-          <div key={item[1]} className="bg-white p-7 rounded-2xl shadow-sm border border-slate-100">
-            <div className="text-3xl mb-4">{item[0]}</div>
-            <h3 className="font-bold text-xl text-slate-800">{item[1]}</h3>
-            <p className="text-slate-500 mt-2">{item[2]}</p>
+          <div
+            key={item[1]}
+            className="bg-white p-8 rounded-3xl border border-pink-100 shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300 text-center"
+          >
+            <div className="text-4xl mb-4">{item[0]}</div>
+            <h3 className="font-bold text-xl text-[#594653]">
+              {item[1]}
+            </h3>
+            <p className="text-[#a18d99] mt-3">
+              {item[2]}
+            </p>
           </div>
         ))}
       </section>
 
       {/* Latest Blogs */}
-      <section id="latest" className="max-w-7xl mx-auto px-6 py-12">
-        <div className="flex flex-col sm:flex-row justify-between sm:items-end gap-4 mb-9">
-          <div>
-            <p className="text-blue-600 font-bold tracking-widest text-sm">
-              OUR COMMUNITY
-            </p>
-            <h2 className="text-3xl md:text-4xl font-extrabold text-slate-900 mt-2">
-              Latest Stories
-            </h2>
-            <p className="text-slate-500 mt-2">
-              Fresh ideas and stories waiting to be explored.
-            </p>
-          </div>
+      <section id="latest" className="max-w-7xl mx-auto px-6 py-14">
 
-          <span className="text-slate-500 font-medium">
-            {blogs.length} Articles
-          </span>
+        <div className="text-center mb-12">
+          <p className="text-pink-400 font-bold tracking-widest text-sm">
+            A LITTLE INSPIRATION
+          </p>
+
+          <h2 className="text-3xl md:text-4xl font-extrabold text-[#594653] mt-3">
+            Latest Stories ♡
+          </h2>
+
+          <p className="text-[#a18d99] mt-3">
+            Beautiful thoughts, creative minds and inspiring words.
+          </p>
+
+          <p className="text-pink-400 mt-4 font-medium">
+            {blogs.length} lovely stories
+          </p>
         </div>
 
         {loading ? (
-          <p className="text-center py-16 text-slate-500">
-            Loading stories...
+          <p className="text-center py-16 text-pink-400">
+            Loading lovely stories... 🌷
           </p>
         ) : blogs.length === 0 ? (
-          <div className="bg-white rounded-3xl p-12 text-center shadow-sm">
+          <div className="bg-white rounded-3xl p-12 text-center shadow-sm border border-pink-100">
             <div className="text-5xl mb-4">📝</div>
-            <h3 className="text-2xl font-bold text-slate-800">
-              No stories yet!
+
+            <h3 className="text-2xl font-bold text-[#594653]">
+              Your story starts here!
             </h3>
-            <p className="text-slate-500 mt-3">
-              Be the first person to share something amazing.
+
+            <p className="text-[#a18d99] mt-3">
+              Be the first to share something beautiful.
             </p>
+
             <Link
               to="/create-blog"
-              className="inline-block mt-6 bg-blue-600 text-white px-6 py-3 rounded-xl hover:bg-blue-700 transition"
+              className="inline-block mt-6 bg-pink-400 text-white px-7 py-3 rounded-full hover:bg-pink-500 transition"
             >
-              Create Your First Blog →
+              Create Your First Blog ♡
             </Link>
           </div>
         ) : (
@@ -120,15 +139,15 @@ function Home() {
             {blogs.map((blog) => (
               <div
                 key={blog._id}
-                className="bg-white rounded-2xl shadow-sm border border-slate-100 p-3 hover:shadow-xl hover:-translate-y-1 transition duration-300"
+                className="bg-white rounded-3xl shadow-sm border border-pink-100 p-3 hover:shadow-xl hover:-translate-y-1 transition duration-300"
               >
                 <BlogCard blog={blog} />
 
                 <Link
                   to={`/blog/${blog._id}`}
-                  className="block text-center bg-slate-900 text-white rounded-xl py-3 mx-2 mb-2 font-semibold hover:bg-blue-600 transition"
+                  className="block text-center bg-pink-100 text-pink-600 rounded-full py-3 mx-2 mb-2 font-semibold hover:bg-pink-400 hover:text-white transition"
                 >
-                  Read Article →
+                  Read Story →
                 </Link>
               </div>
             ))}
@@ -137,13 +156,17 @@ function Home() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-slate-950 text-slate-400 py-9 text-center">
-        <h3 className="text-white text-xl font-bold mb-2">
-          BlogApp
+      <footer className="bg-[#594653] text-pink-100 py-10 text-center">
+        <h3 className="text-2xl font-bold mb-2">
+          BlogBloom. 🌷
         </h3>
-        <p>Share your thoughts. Inspire the world.</p>
-        <p className="text-sm mt-4">
-          © 2026 BlogApp. All rights reserved.
+
+        <p className="text-pink-200">
+          Create. Express. Inspire.
+        </p>
+
+        <p className="text-sm mt-5 text-pink-300">
+          © 2026 BlogBloom. All rights reserved.
         </p>
       </footer>
 

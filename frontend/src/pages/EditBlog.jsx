@@ -63,27 +63,28 @@ function EditBlog() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-950 via-blue-950 to-slate-900 px-5 py-12">
-      <div className="max-w-3xl mx-auto bg-white rounded-2xl shadow-2xl p-8 md:p-10">
+    <div className="min-h-screen bg-gradient-to-br from-[#fce4ec] via-[#fffaf8] to-[#eee7fa] px-5 py-12">
+
+      <div className="max-w-3xl mx-auto bg-white rounded-3xl shadow-lg border border-pink-100 p-8 md:p-10">
 
         <div className="text-center mb-8">
-          <p className="text-blue-600 font-semibold uppercase tracking-widest text-sm">
-            Improve your story
+          <p className="text-pink-500 font-semibold uppercase tracking-widest text-sm">
+            MAKE YOUR STORY EVEN BETTER ♡
           </p>
 
-          <h1 className="text-4xl font-extrabold text-slate-900 mt-2">
-            Edit Your Blog
+          <h1 className="text-4xl font-extrabold text-[#594653] mt-3">
+            Edit Your Blog 🌷
           </h1>
 
-          <p className="text-gray-500 mt-3">
-            Make changes, refine your ideas, and update your story.
+          <p className="text-[#a18d99] mt-3">
+            Refine your ideas and make your story shine.
           </p>
         </div>
 
         <form onSubmit={handleSubmit} className="space-y-6">
 
           <div>
-            <label className="block font-semibold text-gray-700 mb-2">
+            <label className="block font-semibold text-[#594653] mb-2">
               Blog Title
             </label>
 
@@ -94,12 +95,12 @@ function EditBlog() {
               onChange={handleChange}
               required
               placeholder="Enter blog title..."
-              className="w-full border border-gray-300 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition"
+              className="w-full border border-pink-200 bg-[#fffaf8] rounded-2xl px-4 py-3 text-[#594653] outline-none focus:ring-2 focus:ring-pink-300 focus:border-pink-400 transition"
             />
           </div>
 
           <div>
-            <label className="block font-semibold text-gray-700 mb-2">
+            <label className="block font-semibold text-[#594653] mb-2">
               Blog Content
             </label>
 
@@ -109,23 +110,23 @@ function EditBlog() {
               onChange={handleChange}
               rows="12"
               required
-              placeholder="Edit your story here..."
-              className="w-full border border-gray-300 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition resize-y"
+              placeholder="Edit your beautiful story here..."
+              className="w-full border border-pink-200 bg-[#fffaf8] rounded-2xl px-4 py-3 text-[#594653] outline-none focus:ring-2 focus:ring-pink-300 focus:border-pink-400 transition resize-y"
             />
           </div>
 
           <div className="flex flex-col sm:flex-row gap-4">
             <button
               type="submit"
-              className="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-xl shadow-lg transition duration-300"
+              className="flex-1 bg-pink-400 hover:bg-pink-500 text-white font-bold py-3 rounded-full shadow-md transition duration-300"
             >
-              Save Changes
+              Save Changes ♡
             </button>
 
             <button
               type="button"
               onClick={() => navigate("/my-blogs")}
-              className="flex-1 border border-gray-300 hover:bg-gray-100 text-gray-700 font-semibold py-3 rounded-xl transition duration-300"
+              className="flex-1 border border-pink-200 hover:bg-pink-50 text-pink-600 font-semibold py-3 rounded-full transition duration-300"
             >
               Cancel
             </button>

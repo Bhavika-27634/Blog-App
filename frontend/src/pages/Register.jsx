@@ -37,26 +37,30 @@ function Register() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-950 via-blue-950 to-indigo-900 flex items-center justify-center px-4 py-12">
+    <div className="min-h-screen bg-gradient-to-br from-[#fce4ec] via-[#fffaf8] to-[#eee7fa] flex items-center justify-center px-4 py-12">
 
-      <div className="bg-white w-full max-w-md p-8 md:p-10 rounded-3xl shadow-2xl">
+      <div className="bg-white w-full max-w-md p-8 md:p-10 rounded-3xl shadow-lg border border-pink-100">
 
         <div className="text-center mb-8">
-          <div className="text-5xl mb-4">🚀</div>
+          <div className="text-5xl mb-4">🌸</div>
 
-          <h1 className="text-3xl font-extrabold text-slate-900">
+          <p className="text-pink-500 text-sm font-semibold tracking-widest">
+            JOIN OUR LITTLE COMMUNITY
+          </p>
+
+          <h1 className="text-3xl font-extrabold text-[#594653] mt-3">
             Create Account
           </h1>
 
-          <p className="text-gray-500 mt-2">
-            Join our community and start sharing your stories.
+          <p className="text-[#a18d99] mt-2">
+            Create your account and start sharing beautiful stories.
           </p>
         </div>
 
         <form onSubmit={handleSubmit} className="space-y-4">
 
           <div>
-            <label className="block text-sm font-semibold text-gray-700 mb-2">
+            <label className="block text-sm font-semibold text-[#594653] mb-2">
               Full Name
             </label>
             <input
@@ -66,12 +70,12 @@ function Register() {
               value={formData.name}
               onChange={handleChange}
               required
-              className="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              className="w-full border border-pink-200 bg-[#fffaf8] rounded-2xl px-4 py-3 text-[#594653] focus:outline-none focus:ring-2 focus:ring-pink-300"
             />
           </div>
 
           <div>
-            <label className="block text-sm font-semibold text-gray-700 mb-2">
+            <label className="block text-sm font-semibold text-[#594653] mb-2">
               Email Address
             </label>
             <input
@@ -81,12 +85,12 @@ function Register() {
               value={formData.email}
               onChange={handleChange}
               required
-              className="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              className="w-full border border-pink-200 bg-[#fffaf8] rounded-2xl px-4 py-3 text-[#594653] focus:outline-none focus:ring-2 focus:ring-pink-300"
             />
           </div>
 
           <div>
-            <label className="block text-sm font-semibold text-gray-700 mb-2">
+            <label className="block text-sm font-semibold text-[#594653] mb-2">
               Password
             </label>
             <input
@@ -96,12 +100,12 @@ function Register() {
               value={formData.password}
               onChange={handleChange}
               required
-              className="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              className="w-full border border-pink-200 bg-[#fffaf8] rounded-2xl px-4 py-3 text-[#594653] focus:outline-none focus:ring-2 focus:ring-pink-300"
             />
           </div>
 
           <div>
-            <label className="block text-sm font-semibold text-gray-700 mb-2">
+            <label className="block text-sm font-semibold text-[#594653] mb-2">
               Confirm Password
             </label>
             <input
@@ -111,27 +115,31 @@ function Register() {
               value={formData.confirmPassword}
               onChange={handleChange}
               required
-              className="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              className="w-full border border-pink-200 bg-[#fffaf8] rounded-2xl px-4 py-3 text-[#594653] focus:outline-none focus:ring-2 focus:ring-pink-300"
             />
           </div>
 
           <button
             type="submit"
-            className="w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-blue-700 hover:shadow-lg transition duration-300"
+            className="w-full bg-pink-400 text-white py-3 rounded-full font-bold hover:bg-pink-500 hover:shadow-lg transition duration-300"
           >
-            Create Account →
+            Create Account ♡
           </button>
 
         </form>
 
-        <p className="text-center text-gray-500 mt-7">
+        <p className="text-center text-[#a18d99] mt-7">
           Already have an account?{" "}
           <Link
             to="/login"
-            className="text-blue-600 font-bold hover:underline"
+            className="text-pink-500 font-bold hover:underline"
           >
             Login
           </Link>
+        </p>
+
+        <p className="text-center text-pink-300 mt-5 text-sm">
+          ✿ Your story begins here ✿
         </p>
 
       </div>
